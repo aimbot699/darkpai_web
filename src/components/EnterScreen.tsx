@@ -30,7 +30,7 @@ const EnterScreen = ({ onEnter }: EnterScreenProps) => {
             className="flex flex-col items-center gap-4"
           >
             <div className="w-16 h-16 rounded-full border-2 border-white/20 flex items-center justify-center overflow-hidden">
-               <img src="/favicon.jpeg" alt="Xpa Arpit" className="w-full h-full object-cover" />
+               <img src="/favicon.jpeg" alt="Darkpai" className="w-full h-full object-cover" />
             </div>
             <h2 className="text-white text-sm font-mono tracking-[0.2em] animate-pulse">
               [ CLICK TO ENTER ]

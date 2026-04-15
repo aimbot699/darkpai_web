@@ -17,7 +17,7 @@ interface TerminalLine {
 const TerminalDialog = ({ open, onOpenChange }: TerminalDialogProps) => {
   const [input, setInput] = useState('');
   const [history, setHistory] = useState<TerminalLine[]>([
-    { type: 'output', content: 'Welcome to Xpa Arpit\'s terminal. Type "help" for commands.' },
+    { type: 'output', content: 'Welcome to Darkpai\'s terminal. Type "help" for commands.' },
   ]);
   const inputRef = useRef<HTMLInputElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -47,15 +47,15 @@ const TerminalDialog = ({ open, onOpenChange }: TerminalDialogProps) => {
   4. clear   - Clear terminal`;
         break;
       case 'server':
-        response = '🎮 Discord Server: discord.gg/yXpGBfYwT2';
+        response = '🎮 Discord Server: discord.gg/NMtGzvhqJz';
         break;
       case 'about':
         response = `👤 About Me:
-  Name: Xpa Arpit
-  Profession: Royal Store Owner`;
+  Name: Darkpai
+  Profession: Gamer`;
         break;
       case 'discord':
-        response = '💬 Discord: @xpa_arpit';
+        response = '💬 Discord: @darkpai69';
         break;
       case 'clear':
         setHistory([{ type: 'output', content: 'Terminal cleared. Type "help" for commands.' }]);
@@ -90,7 +90,7 @@ const TerminalDialog = ({ open, onOpenChange }: TerminalDialogProps) => {
                <div className="w-3 h-3 rounded-sm bg-primary/20 hover:bg-yellow-500/50 transition-colors" />
                <div className="w-3 h-3 rounded-sm bg-primary/20 hover:bg-green-500/50 transition-colors" />
              </div>
-             <span className="text-[10px] font-mono font-bold tracking-[0.2em] text-primary/80 uppercase">XpaArpitOS v1.0.4 - Secure_Session</span>
+             <span className="text-[10px] font-mono font-bold tracking-[0.2em] text-primary/80 uppercase">DarkpaiOS v1.0.4 - Secure_Session</span>
           </div>
           <div className="flex gap-4 items-center">
              <div className="flex gap-2">
@@ -116,7 +116,7 @@ const TerminalDialog = ({ open, onOpenChange }: TerminalDialogProps) => {
             </div>
           ))}
           <div className="flex items-center gap-2 pt-2">
-            <span className="text-primary font-bold">xpa_arpit@system:~#</span>
+            <span className="text-primary font-bold">darkpai69@system:~#</span>
             <input
               ref={inputRef}
               type="text"

@@ -12,13 +12,13 @@ const contacts: ContactLink[] = [
     icon: <MessageCircle size={14} />,
     label: 'Discord Server',
     value: 'Join my Discord',
-    href: 'https://discord.gg/yXpGBfYwT2',
+    href: 'https://discord.gg/NMtGzvhqJz',
   },
   {
     icon: <MessageCircle size={14} />,
     label: 'Discord Personal',
-    value: '@xpa_arpit',
-    href: 'https://discord.com/users/1418549588976992382',
+    value: '@darkpai69',
+    href: 'https://discord.com/users/1016564041491173398',
   },
 ];
 

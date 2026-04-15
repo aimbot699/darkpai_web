@@ -2,7 +2,7 @@ services:
   profile-web:
     build: .
     ports:
-      - "8083:8083"
+      - "8081:8081"
     environment:
-      - PORT=8083
+      - PORT=8081
     restart: always

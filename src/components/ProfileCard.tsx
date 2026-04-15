@@ -19,7 +19,7 @@ const tracks = [
 ];
 
 // Discord User ID for Lanyard API
-const DISCORD_USER_ID = '1418549588976992382';
+const DISCORD_USER_ID = '1016564041491173398';
 
 const ProfileCard = () => {
   const [activeTab, setActiveTab] = useState<'home' | 'contact'>('home');
@@ -52,11 +52,13 @@ const ProfileCard = () => {
                 {/* Header */}
                 <div className="mb-4 sm:mb-5 md:mb-6">
                   <h1 className="text-xl sm:text-2xl md:text-3xl mb-0 font-medium leading-none tracking-tight font-retro">
-                    Xpa Arpit
+                    Darkpai
                   </h1>
-                  <p className="text-muted-foreground text-xs sm:text-sm leading-none mt-1 sm:mt-2">
-                    Royal Store Owner
-                  </p>
+                  <div className="flex flex-col gap-1.5 mt-2">
+                    <p className="text-muted-foreground text-xs font-medium tracking-wide">
+                      A chill gamer living the game
+                    </p>
+                  </div>
                 </div>
 
                 {/* Discord Status */}
@@ -90,6 +92,7 @@ const ProfileCard = () => {
           </div>
         </div>
       </motion.div>
+
 
       <TerminalDialog open={terminalOpen} onOpenChange={setTerminalOpen} />
     </>

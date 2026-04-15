@@ -20,6 +20,6 @@ RUN npm install --omit=dev && npm install express@4.18.2
 COPY --from=builder /app/dist ./dist
 COPY server.js ./
 
-EXPOSE 8083
+EXPOSE 8081
 
 CMD ["node", "server.js"]
